@@ -1,0 +1,28 @@
+.cart-item {
+  padding: 0.75rem 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.cart-item:not(:last-child) {
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-item-name {
+  font-size: 1rem;
+}
+
+.cart-item-quantity {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.cart-item-quantity span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cart-item-quantity button {
+  font-size: 1rem;
+}
